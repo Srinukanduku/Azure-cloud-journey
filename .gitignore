@@ -1,0 +1,10 @@
+# Never upload secrets or keys
+.env
+*.pem
+*.key
+id_ed25519
+
+# Terraform files (used later)
+*.tfstate
+.tfstate.
+.terraform/
